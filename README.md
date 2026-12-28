@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 微光归途 · HOMEWARD GLOW
+
+一款可以亲手点亮的有声水彩绘本。跟着麦穗擦亮停摆的钟楼，在雨夜温一壶茶，再把一路拾来的微光带回星下麦田。
+
+- [在线游玩 · itch.io](https://ear-of-wheat.itch.io/homeward-glow)
+- [下载 Windows 便携版](https://github.com/Ear-Of-Wheat/homeward-glow/releases/latest/download/HomewardGlow-Windows-x64.exe)
+- [下载 Android 版](https://github.com/Ear-Of-Wheat/homeward-glow/releases/latest/download/HomewardGlow-Android.apk)
+- [查看游戏源码](https://github.com/Ear-Of-Wheat/homeward-glow)
